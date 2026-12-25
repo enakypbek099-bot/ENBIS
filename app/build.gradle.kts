@@ -3,7 +3,9 @@ plugins {
     // Kotlin встроен в AGP 9, отдельный плагин org.jetbrains.kotlin.android не нужен.
     id("com.android.application")
 }
-
+plugins {
+    id("com.android.application") version "9.5.3" apply false
+}
 android {
     namespace = "com.enbis.app"
     compileSdk = 37
